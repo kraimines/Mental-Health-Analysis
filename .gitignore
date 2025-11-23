@@ -1,0 +1,31 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Data files (for privacy)
+*.xlsx
+*.xls
+*.csv
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# RStudio files
+.Rproj.user/
+.Rhistory
+.RData
